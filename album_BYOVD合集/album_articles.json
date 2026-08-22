@@ -1,0 +1,722 @@
+[
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "224",
+   "g": "243",
+   "r": "225"
+  },
+  "create_time": "1778848374",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483658_1",
+  "msgid": "2247483658",
+  "title": "利用BYOVD打造属于你自己的\"武器库\"",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "251",
+   "g": "252",
+   "r": "251"
+  },
+  "create_time": "1779003357",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483677_1",
+  "msgid": "2247483677",
+  "title": "BYOVD第二弹BiosToolCommonDriver驱动分析和利用",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "50",
+   "g": "50",
+   "r": "45"
+  },
+  "create_time": "1779266078",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483683_1",
+  "msgid": "2247483683",
+  "title": "BYOVD中的\"终结者武器\"Killer",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1779810878",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483696_1",
+  "msgid": "2247483696",
+  "title": "BYOVD 内存读写驱动的“灵魂伴侣”Va2Pa",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1780045953",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483713_1",
+  "msgid": "2247483713",
+  "title": "BYOVD 新加国产读写内存利器",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1780221508",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483736_1",
+  "msgid": "2247483736",
+  "title": "BYOVD 读写内存驱动应用，加载无签名驱动",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "17",
+   "r": "13"
+  },
+  "create_time": "1780472128",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483750_1",
+  "msgid": "2247483750",
+  "title": "BYOVD 再次分析国产读写内存漏洞驱动\"WinHwDriver\"",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "26",
+   "g": "17",
+   "r": "14"
+  },
+  "create_time": "1780660633",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483766_1",
+  "msgid": "2247483766",
+  "title": "利用BYOVD内存读写驱动，获取lsass进程的dmp文件",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1780732676",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483779_1",
+  "msgid": "2247483779",
+  "title": "BYOVD 新增读写内存驱动“PGRHostControl”",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "26",
+   "g": "17",
+   "r": "14"
+  },
+  "create_time": "1780817649",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483790_1",
+  "msgid": "2247483790",
+  "title": "BYOVD 新增租号器利用的Killer",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1780994119",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483797_1",
+  "msgid": "2247483797",
+  "title": "BYOVD 来自安全公司的Killer",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1781284228",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483811_1",
+  "msgid": "2247483811",
+  "title": "BYOVD 一个可以下载到符号的读内存驱动“KSLD”",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1781533475",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483821_1",
+  "msgid": "2247483821",
+  "title": "BYOVD 加上SysWhispers4有没有搞头？",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1781772623",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483836_1",
+  "msgid": "2247483836",
+  "title": "BYOVD 来自国内制造大厂的内存写驱动“WinMsrDev”",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1781918400",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483849_1",
+  "msgid": "2247483849",
+  "title": "BYOVD 又一国人提交的Killer“ardrv.sys”",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "26",
+   "g": "17",
+   "r": "15"
+  },
+  "create_time": "1781998200",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483864_1",
+  "msgid": "2247483864",
+  "title": "BYOVD 一个功能很强大的驱动“WinNotify.sys”",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1782174599",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483881_1",
+  "msgid": "2247483881",
+  "title": "BYOVD ：漏洞利用控制码重复率极高的读写内存驱动\"WinRing0_1_2_0.sys\"",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1782190000",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483891_1",
+  "msgid": "2247483891",
+  "title": "BYOVD 读写有些鸡肋的驱动“MyPortIO_x64.sys”",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "26",
+   "g": "17",
+   "r": "14"
+  },
+  "create_time": "1782304041",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483904_1",
+  "msgid": "2247483904",
+  "title": "BYOVD： 来自遥*领先厂家的Killer - \"HWAuidoOs2Ec.sys\"",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "24",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1782456593",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483918_1",
+  "msgid": "2247483918",
+  "title": "BYOVD 比较少有的强制删除文件的“IMFForceDelete.sys”",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1782551443",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483930_1",
+  "msgid": "2247483930",
+  "title": "BYOVD 国人在发现KILLER这块是真的强---“MonProcessEX.sys”",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1782723711",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483948_1",
+  "msgid": "2247483948",
+  "title": "BYOVD 来自“巨硬”老版本杀软驱动的Killer \"KSLDriver.sys\"",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1783556460",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483958_1",
+  "msgid": "2247483958",
+  "title": "BYOVD 来自一个*吧厂家的读写内存驱动\"HardwareMon-x86.sys\"",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1783731600",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483970_1",
+  "msgid": "2247483970",
+  "title": "BYOVD 已经被利用的读写驱动“ktapi.sys”",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1783863276",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483978_1",
+  "msgid": "2247483978",
+  "title": "BYOVD 从租号器中寻找Killer",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1784595600",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247483995_1",
+  "msgid": "2247483995",
+  "title": "BYOVD : 读写内存的“老演员”---RwDrv.sys",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "17",
+   "r": "14"
+  },
+  "create_time": "1785219300",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247484006_1",
+  "msgid": "2247484006",
+  "title": "BYOVD 还能使用的读写内存驱动“mtxC9CB.sys”",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1785480540",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247484015_1",
+  "msgid": "2247484015",
+  "title": "BYOVD 签名有点年头的读写驱动\"\"LECOMAx64.sys",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1785588471",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247484027_1",
+  "msgid": "2247484027",
+  "title": "BYOVD 驱动实现的驱动加载器\"wifis\"",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1785644521",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247484042_1",
+  "msgid": "2247484042",
+  "title": "BYOVD 读写驱动“HP_SWTOOLS_DRIVER.sys”",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "17",
+   "r": "14"
+  },
+  "create_time": "1786243560",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247484068_1",
+  "msgid": "2247484068",
+  "title": "BYOVD Killer---\"DCRCVDrv.sys\"",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1786500000",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247484076_1",
+  "msgid": "2247484076",
+  "title": "BYOVD 轻量级读内存驱动“zntport.sys”",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1786592699",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247484086_1",
+  "msgid": "2247484086",
+  "title": "BYOVD 少见的读写进程内存驱动",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1786845780",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247484095_1",
+  "msgid": "2247484095",
+  "title": "BYOVD 依旧是个可以Map Memory的驱动",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1787034482",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247484115_1",
+  "msgid": "2247484115",
+  "title": "BYOVD 多功能驱动文件\"RootLaser.sys\"",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ },
+ {
+  "cover_img_1_1": "",
+  "cover_theme_color": {
+   "b": "25",
+   "g": "16",
+   "r": "13"
+  },
+  "create_time": "1787310000",
+  "is_pay_subscribe": "0",
+  "is_read": "0",
+  "item_show_type": "0",
+  "itemidx": "1",
+  "key": "2247484131_1",
+  "msgid": "2247484131",
+  "title": "BYOVD : 用于读取内存的恶意驱动文件\"fsdevdr0.sys\"",
+  "title_gen_type": "0",
+  "tts_is_ban": "0",
+  "url": "(archived)",
+  "user_read_status": "0"
+ }
+]

@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{19037D5B-6296-D37D-F1B4-BF5A5F7A764C}</ProjectGuid>
+    <RootNamespace>UsingBYOVD</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <ProjectName>UsingBYOVD</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.props" />
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <AdditionalIncludeDirectories>./;./Utils/;./DriverUtils/;./Syscalls/;./BYOVD/;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <UACExecutionLevel>AsInvoker</UACExecutionLevel>
+      <AdditionalDependencies>ntdll.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <AdditionalIncludeDirectories>./;./Utils/;./DriverUtils/;./Syscalls/;./BYOVD/;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <UACExecutionLevel>AsInvoker</UACExecutionLevel>
+      <AdditionalDependencies>ntdll.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="BYOVD\Ardrv.h" />
+    <ClInclude Include="BYOVD\ArdrvBin.hpp" />
+    <ClInclude Include="BYOVD\BiosToolCommonDriver.h" />
+    <ClInclude Include="BYOVD\BiosToolCommonDriverBin.hpp" />
+    <ClInclude Include="BYOVD\BootRepair.h" />
+    <ClInclude Include="BYOVD\BootRepairBin.hpp" />
+    <ClInclude Include="BYOVD\CorMem.h" />
+    <ClInclude Include="BYOVD\CorMemBin.hpp" />
+    <ClInclude Include="BYOVD\GGProtect64.h" />
+    <ClInclude Include="BYOVD\GGProtect64Bin.hpp" />
+    <ClInclude Include="BYOVD\HardwareMon.h" />
+    <ClInclude Include="BYOVD\HardwareMonBin.hpp" />
+    <ClInclude Include="BYOVD\HP_WKS_SWTOOLS_DRIVER.h" />
+    <ClInclude Include="BYOVD\HP_WKS_SWTOOLS_DRIVER_Bin.hpp" />
+    <ClInclude Include="BYOVD\HWAudioX64.h" />
+    <ClInclude Include="BYOVD\HWAudioX64Bin.hpp" />
+    <ClInclude Include="BYOVD\IMFForceDelete123.h" />
+    <ClInclude Include="BYOVD\IMFForceDelete123Bin.hpp" />
+    <ClInclude Include="BYOVD\IUForceDelete.h" />
+    <ClInclude Include="BYOVD\IUForceDeleteBin.hpp" />
+    <ClInclude Include="BYOVD\KslD.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="BYOVD\KslDBin.hpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="BYOVD\Ktapi.h" />
+    <ClInclude Include="BYOVD\KtapiBin.hpp" />
+    <ClInclude Include="BYOVD\MonProcessEX.h" />
+    <ClInclude Include="BYOVD\MonProcessEXBin.hpp" />
+    <ClInclude Include="BYOVD\MyPortIODev.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="BYOVD\MyPortIODevBin.hpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="BYOVD\PGRHostControl.h" />
+    <ClInclude Include="BYOVD\PGRHostControlBin.hpp" />
+    <ClInclude Include="BYOVD\ProcessCtr.h" />
+    <ClInclude Include="BYOVD\ProcessCtrBin.hpp" />
+    <ClInclude Include="BYOVD\WinMsrDev.h" />
+    <ClInclude Include="BYOVD\WinMsrDevBin.hpp" />
+    <ClInclude Include="DriverUtils\DriverKiller.hpp" />
+    <ClInclude Include="DriverUtils\DriverLoader.h" />
+    <ClInclude Include="DriverUtils\DriverProvider.hpp" />
+    <ClInclude Include="DriverUtils\DriverSelector.hpp" />
+    <ClInclude Include="DriverUtils\DriverService.hpp" />
+    <ClInclude Include="DriverUtils\DriverWorker.hpp" />
+    <ClInclude Include="DriverUtils\ForceDeleteFile.hpp" />
+    <ClInclude Include="DriverUtils\ObjectProxy.hpp" />
+    <ClInclude Include="Log.hpp" />
+    <ClInclude Include="MappingDriverBin.hpp" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="Singleton.hpp" />
+    <ClInclude Include="SuperFetch.h" />
+    <ClInclude Include="Syscalls\SCSyscalls.h" />
+    <ClInclude Include="Utils\FileUtils.hpp" />
+    <ClInclude Include="Utils\KernelUtils.hpp" />
+    <ClInclude Include="Utils\PEUtils.hpp" />
+    <ClInclude Include="Utils\Utils.hpp" />
+    <ClInclude Include="va2pa.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BYOVD\Ardrv.cpp" />
+    <ClCompile Include="BYOVD\BiosToolCommonDriver.cpp" />
+    <ClCompile Include="BYOVD\BootRepair.cpp" />
+    <ClCompile Include="BYOVD\CorMem.cpp" />
+    <ClCompile Include="BYOVD\GGProtect64.cpp" />
+    <ClCompile Include="BYOVD\HardwareMon.cpp" />
+    <ClCompile Include="BYOVD\HP_WKS_SWTOOLS_DRIVER.cpp" />
+    <ClCompile Include="BYOVD\HWAudioX64.cpp" />
+    <ClCompile Include="BYOVD\IMFForceDelete123.cpp" />
+    <ClCompile Include="BYOVD\IUForceDelete.cpp" />
+    <ClCompile Include="BYOVD\KslD.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="BYOVD\Ktapi.cpp" />
+    <ClCompile Include="BYOVD\MonProcessEX.cpp" />
+    <ClCompile Include="BYOVD\MyPortIODev.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="BYOVD\PGRHostControl.cpp" />
+    <ClCompile Include="BYOVD\ProcessCtr.cpp" />
+    <ClCompile Include="BYOVD\WinMsrDev.cpp" />
+    <ClCompile Include="DriverUtils\DriverLoader.cpp" />
+    <ClCompile Include="DriverUtils\DriverProvider.cpp" />
+    <ClCompile Include="DriverUtils\DriverService.cpp" />
+    <ClCompile Include="DriverUtils\DriverWorker.cpp" />
+    <ClCompile Include="Main.cpp" />
+    <ClCompile Include="Singleton.cpp" />
+    <ClCompile Include="Syscalls\SCSyscalls.c" />
+    <ClCompile Include="Utils\FileUtils.cpp" />
+    <ClCompile Include="Utils\KernelUtils.cpp" />
+    <ClCompile Include="Utils\PEUtils.cpp" />
+    <ClCompile Include="Utils\Utils.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="DriverLoader.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="BinaryEvil.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="Syscalls\SCSyscallsMscc.asm" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.targets" />
+  </ImportGroup>
+</Project>
